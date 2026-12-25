@@ -1,0 +1,16 @@
+# build output
+build/bin
+frontend/dist
+*.exe
+
+# dependencies and caches (recreated by the build)
+node_modules
+frontend/package.json.md5
+
+# editor and OS files
+.vscode/
+!frontend/.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

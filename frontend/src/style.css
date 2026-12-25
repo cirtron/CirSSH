@@ -1,0 +1,68 @@
+:root {
+  --bg: #16181d;
+  --bg2: #1d2027;
+  --bg3: #252932;
+  --bg4: #2e333e;
+  --line: #333845;
+  --text: #d8dce4;
+  --muted: #8b93a3;
+  --accent: #3aa3ff;
+  --accent2: #1f7fd6;
+  --ok: #3fbf7f;
+  --warn: #e5b04a;
+  --err: #ef5f5f;
+  --radius: 6px;
+  --mono: 'Cascadia Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+  user-select: none;
+}
+
+input, select, button, textarea { font: inherit; color: inherit; }
+
+input[type='text'], input[type='password'], input[type='number'], select, textarea {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 5px 8px;
+  outline: none;
+  user-select: text;
+  min-width: 0;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+
+button {
+  background: var(--bg4);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 5px 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+button:hover:not(:disabled) { background: #39404d; }
+button:disabled { opacity: 0.45; cursor: default; }
+button.primary { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+button.primary:hover:not(:disabled) { background: var(--accent); }
+button.danger { background: #8e2f2f; border-color: #8e2f2f; color: #fff; }
+button.icon-btn { padding: 4px; background: transparent; border-color: transparent; color: var(--muted); }
+button.icon-btn:hover:not(:disabled) { background: var(--bg4); color: var(--text); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #3a404c; border-radius: 5px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.wails-drop-target-active { outline: 2px dashed var(--accent); outline-offset: -4px; }
