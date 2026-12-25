@@ -336,19 +336,3 @@ frontend (`frontend/dist`), so on a fresh clone run `./scripts/build-windows.sh`
 - The read-only check is cautious but not perfect: read the command before you click **Run**.
 - Saved passwords stay on the PC where they were saved; exported session files don't include them.
 
-## Developer and contact
-
-| | |
-|---|---|
-| Developer | Cirtron Technology Development Ltd. |
-| Email | [info@cirtron.com](mailto:info@cirtron.com) |
-| Website | [https://www.cirtron.com](https://www.cirtron.com) |
-
-## Licence
-
-Proprietary software. Copyright © 2026 Cirtron Technology Development Ltd. All rights reserved.
-Copying, changing or distributing it without written permission is not allowed.
-
-CirSSH uses open-source components that keep their own licences, among them Wails,
-golang.org/x/crypto, pkg/sftp, anthropic-sdk-go, xterm.js and Svelte. Their licence files are in the
-Go module cache (`go mod download`) and in `frontend/node_modules` after `npm install`.
